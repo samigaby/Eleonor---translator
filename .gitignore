@@ -1,0 +1,9 @@
+# 1. Ignorar TUDO por padrão
+*
+
+# 2. Permitir (não ignorar) os arquivos da nossa vitrine
+!README.md
+!LICENSE
+!assets/
+!assets/*
+!.gitignore
